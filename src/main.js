@@ -1161,17 +1161,14 @@ function trigger() {
 
         let exploit_success = false;
 
-        const has_net = has_network_interface();
         const relapse_supported = compare_version(FW_VERSION, "7.00") >= 0 &&
                                   compare_version(FW_VERSION, "13.60") <= 0 &&
                                   FW_VERSION !== "9.05";
 
-        if (relapse_supported && has_net) {
+        if (relapse_supported) {
             exploit_success = await start_relapse();
         } else if (compare_version(FW_VERSION, "10.01") <= 0) {
             exploit_success = await start_lapse();
-        } else if (compare_version(FW_VERSION, "13.60") <= 0) {
-            exploit_success = await start_relapse();
         } else {
             send_notification("[ERROR] Unsupported fw: " + FW_VERSION);
             await kill_youtube(5000);
