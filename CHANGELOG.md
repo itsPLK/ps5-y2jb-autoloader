@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.2.0
+- Relapse: KASLR leak now works fully offline, no active network interface required
+- Relapse: used by default on FW 7.00–13.60 regardless of network state (except 9.05, which uses Lapse)
+- Updated [elfldr](https://github.com/itsPLK/ps5-elfldr) to v0.28
+- Updated [unified-autoloader](https://github.com/itsPLK/ps5-unified-autoloader) to v0.1.8
+  - includes bundled [Payload Manager](https://github.com/itsPLK/ps5-payload-manager) v0.6.6
+
 ## v1.1.0
 - Relapse: Switched to [notmaj0r](https://github.com/notmaj0r)'s port
 - Autoloader: Fix socket readiness polling for elfldr, eliminating the 1-second startup delay

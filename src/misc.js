@@ -234,11 +234,6 @@ function get_current_ip() {
     return null;
 }
 
-function has_network_interface() {
-    return get_current_ip() !== null;
-}
-
-
 function is_jailbroken() {
 
     const cur_uid = syscall(SYSCALL.getuid);

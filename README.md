@@ -76,7 +76,7 @@ You can also restore [Y2JB](https://github.com/Gezine/Y2JB) (remote loader) syst
 - or install separate YT app from different region, and use FTP to place `download0.dat` from releases page in `/user/download/PPSA0165*/`
 
 > [!NOTE]
-> Relapse requires an active network interface (Wi-Fi or Ethernet connected to a local network; Internet access is not required). On FW 7.00–10.01, it is used when a network interface is detected (falling back to Lapse otherwise). On FW 10.20–13.60, an active network interface is required.
+> Relapse is the default exploit on FW 7.00–13.60. Lapse is used on FW 9.05 and on FW below 7.00 (up to 10.01).
 
 ## Additional Info
 
