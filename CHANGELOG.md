@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+- Userland: Added support for YouTube `01.009.371` (minimum firmware 13.60)
+- Userland: Replaced the hole leak and adopted the unstable ARW primitive from CivSwitch
+  - This is userland-only groundwork; kernel exploit support above firmware 13.60 is still needed
+- Updated [elfldr](https://github.com/itsPLK/ps5-elfldr) to v0.28.1 (rebuilt with latest SDK, submodule pin unchanged)
+- Updated [unified-autoloader](https://github.com/itsPLK/ps5-unified-autoloader) to v0.1.9
+  - includes bundled [Payload Manager](https://github.com/itsPLK/ps5-payload-manager) v0.6.7
+
 ## v1.2.0
 - Relapse: KASLR leak now works fully offline, no active network interface required
 - Relapse: used by default on FW 7.00–13.60 regardless of network state (except 9.05, which uses Lapse)
